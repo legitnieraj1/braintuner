@@ -65,7 +65,7 @@ export default function InstagramCarousel() {
             >
               {/* Instagram blockquote iframe method */}
               <iframe
-                src={`${post.url}embed/captioned`}
+                src={`${post.url}embed`}
                 className="w-full h-full border-none pointer-events-auto bg-white"
                 frameBorder="0"
                 scrolling="no"
